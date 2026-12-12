@@ -5,7 +5,7 @@ layout: app-page
 ---
 # Privacy Policy for WooHoo
 
-**Last updated: November 1, 2026**
+**Last updated: December 12, 2026**
 
 Your privacy matters to us. WooHoo helps you track intimate moments securely while respecting your personal data protection.
 
@@ -13,10 +13,12 @@ This policy describes WooHoo 2.3.0 and later. Where earlier versions work differ
 
 ## Information We Collect
 
-WooHoo handles two categories of information:
+WooHoo handles these categories of information:
 
-1. **Information you provide:** data about your events, including dates, ratings, tags, moods, places and duration. This data is stored only on your device. Places are labels you choose (for example "Bedroom"); WooHoo never accesses your device's location
-2. **Crash reports:** technical information sent when the app crashes, so we can fix it (see Third-Party Services). WooHoo does not use analytics and does not track how you use the app
+1. **Information you provide:** data about your events, including dates, ratings, tags, moods, places and duration. This data is stored only on your device. Places are labels you choose (for example "Bedroom"). If you give a place a position, either by picking it on the map or by using your current location, WooHoo reads your location only at that moment and only with your permission, and stores the position on your device only. Searching the map sends what you type to Apple's (iOS) or Google's (Android) map service
+2. **Crash reports:** technical information sent when the app crashes, so we can fix it (see Third-Party Services)
+3. **Anonymous usage statistics:** from version 3.4.0, counts of which screens and features get used, so we can see what's working and what to improve. They never include your events. You can turn them off at any time (see Anonymous Usage Statistics)
+4. **Answers you send us:** if you answer one of WooHoo's short in-app questions (see In-App Questions)
 
 ## How We Use Your Information
 
@@ -27,6 +29,35 @@ We use your information to:
 - Enable optional features like public leaderboards (with your explicit consent)
 
 We never share your personal information with third parties without your consent.
+
+## Anonymous Usage Statistics
+
+From version 3.4.0, WooHoo sends anonymous usage statistics so we can understand how the app is used and improve it. This is on by default, and you can turn it off at any time in Settings → Privacy → Share anonymous usage.
+
+### What Gets Sent
+
+- How many times you opened each screen (for example Statistics, Achievements, Leaderboard or Premium) and used certain buttons (for example starting to join the leaderboard, or starting a purchase)
+- Whether you finished or skipped the welcome screens, whether you have saved at least one entry, and whether you saved an entry in the last 7 days (yes or no)
+- Which settings are on (for example App Lock, reminders, notifications, dark mode, Apple Health sync, the leaderboard) and which of the "What to track" fields you turned off
+- Whether you use WooHoo for free or with Premium
+- The first and last day you opened the app and on how many days you opened it (dates only, no times)
+- Your platform (iOS or Android), app version, and whether the app was installed from the App Store or Google Play or is a test copy
+
+These statistics are stored on Google Cloud Firestore under a random ID generated on your device. That ID is not your leaderboard ID, it is not linked to your name, email, username or advertising identifier, and it is only used for these statistics.
+
+### What NEVER Gets Sent
+
+- Your events or anything in them: dates, times, ratings, moods, tags, places, notes, duration or orgasms
+- How many entries you have, or the dates you saved them
+- Your leaderboard username, or anything else that identifies you
+
+### Turning It Off
+
+When you turn usage statistics off, WooHoo stops counting, forgets the counts kept on your device, and deletes the statistics it uploaded. If your device is offline at that moment, WooHoo retries the next time you open the app.
+
+## In-App Questions
+
+WooHoo occasionally asks a short question, for example what would make the app more useful, or why the leaderboard isn't for you. Answering is up to you. If you answer, WooHoo sends your choice, any text you type, your platform, the app version and the date. Answers are not linked to your usage statistics, your leaderboard entry or any other identifier, so we can't tell who sent them. Please don't include names or other personal details in what you type.
 
 ## Public Leaderboards (Optional)
 
@@ -43,6 +74,7 @@ If you choose to enable leaderboards, the following aggregated statistics are ma
 - Frequency (events per week)
 - Average duration per event
 - The day your statistics were last updated (date only, no time)
+- Whether your entry was created from a test copy of the app (App Review, TestFlight or Google Play's test devices), so test entries can be hidden from the leaderboard
 
 Versions before 2.3.0 also shared the exact date and time of your first and most recent event. These are removed from your entry the next time it updates after you install 2.3.0 or later.
 
@@ -94,19 +126,22 @@ You have complete control over your data:
 
 - You can delete your event data from your device at any time within the app
 - You can export your data for backup purposes
-- You can turn optional features (Apple Health sync, leaderboards) on or off at any time
+- You can turn optional features (Apple Health sync, leaderboards, anonymous usage statistics) on or off at any time
 - Turning off leaderboards removes your username and statistics from the public leaderboard
+- Turning off usage statistics deletes the statistics WooHoo uploaded
 - Leaderboard participation is entirely optional and does not affect core app functionality
 
 ## Data Retention
 
 - Event data stays on your device until you delete it in the app or uninstall WooHoo
 - Leaderboard statistics stay public while leaderboards are on, and are removed when you turn them off (see Disabling Leaderboards)
+- Anonymous usage statistics are deleted when you turn them off, or about 13 months after you last opened the app
+- Answers to in-app questions are deleted after 2 years
 - Crash reports are kept by Firebase Crashlytics for 90 days
 
 ## Security
 
-Everything WooHoo sends over the internet (crash reports and leaderboard statistics) is encrypted in transit using HTTPS. Event data on your device is kept in WooHoo's private app storage and protected by your device's built-in encryption.
+Everything WooHoo sends over the internet (crash reports, leaderboard statistics, usage statistics and answers to in-app questions) is encrypted in transit using HTTPS. Event data on your device is kept in WooHoo's private app storage and protected by your device's built-in encryption.
 
 ## Purchases
 
@@ -118,11 +153,11 @@ WooHoo always uses:
 
 - **Firebase Crashlytics:** to collect crash reports for improving app stability. A crash report contains the error, device model, operating system version, app version and a random installation identifier. It never contains your events. In versions before 2.3.0, if you had joined leaderboards, crash reports could also include your leaderboard username and the random ID of your leaderboard entry; those reports are deleted after 90 days
 
-When you opt in to leaderboards, we also use:
+WooHoo also uses:
 
-- **Google Cloud Firestore:** to store and retrieve public leaderboard statistics, identified by your chosen username and a random ID generated on your device
+- **Google Cloud Firestore:** to store anonymous usage statistics (unless you turn them off) and answers to in-app questions, and, when you opt in to leaderboards, to store and retrieve public leaderboard statistics, identified by your chosen username and a random ID generated on your device
 
-WooHoo does not use analytics, advertising or tracking SDKs, and does not collect your advertising identifier.
+WooHoo does not use third-party analytics, advertising or tracking SDKs, does not track you across other apps or websites, and does not collect your advertising identifier.
 
 These services are provided by Google and are subject to [Google's Privacy Policy](https://policies.google.com/privacy).
 
@@ -130,7 +165,7 @@ These services are provided by Google and are subject to [Google's Privacy Polic
 
 If you are in the EU, the UK or another region with similar laws, you have the right to access, correct, delete or export your personal data, to withdraw your consent at any time, and to lodge a complaint with your local data protection authority.
 
-Leaderboard data is processed only with your consent, which you give by turning leaderboards on and withdraw by turning them off. Crash reports are processed on the basis of our legitimate interest in keeping the app stable.
+Leaderboard data is processed only with your consent, which you give by turning leaderboards on and withdraw by turning them off. Answers to in-app questions are processed with your consent, which you give by sending them. Crash reports are processed on the basis of our legitimate interest in keeping the app stable, and anonymous usage statistics on the basis of our legitimate interest in improving the app; you can object to the latter at any time by turning them off.
 
 To exercise any of these rights, contact us using the details below.
 
