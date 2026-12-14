@@ -2,9 +2,25 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["RJ92L4FJY8.xyz.stipe.packy"],
+        "appIDs": [
+          "RJ92L4FJY8.xyz.stipe.packy"
+        ],
         "components": [
-          { "/": "/packmate/join", "comment": "PackMate shared-trip invites" }
+          {
+            "/": "/packmate/join",
+            "comment": "PackMate shared-trip invites"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "RJ92L4FJY8.xyz.stipe.letterchess"
+        ],
+        "components": [
+          {
+            "/": "/letterchess/invite",
+            "comment": "Letter Chess invitations"
+          }
         ]
       }
     ]

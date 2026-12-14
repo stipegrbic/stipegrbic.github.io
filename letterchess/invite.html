@@ -1,0 +1,128 @@
+---
+layout: null
+permalink: /letterchess/invite
+sitemap: false
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>An invitation to Letter Chess</title>
+  <meta name="description" content="A friend invites you to a slow game of chess by letter.">
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="A game of chess by letter">
+  <meta property="og:description" content="A friend invites you to a slow game of chess, one letter at a time.">
+  <meta property="og:image" content="https://stipe.xyz/letterchess/icon.png">
+  <style>
+    :root {
+      --desk: #ffe8a3; --card: #fffaf0; --ink: #1d2340; --soft: #5f6c99;
+      --red: #e8432c; --blue: #2a5bd7; --line: #ead9a8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --desk: #16203d; --card: #1f2a4d; --ink: #f2f3f8; --soft: #a9b3d6; --line: #2c3a66; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      padding: 24px 16px; background: var(--desk); color: var(--ink);
+      font: 17px/1.5 ui-rounded, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    main { width: 100%; max-width: 420px; text-align: center; }
+    .card {
+      position: relative; background: var(--card); border-radius: 14px; padding: 34px 24px 28px;
+      box-shadow: 0 6px 0 var(--line);
+    }
+    /* The airmail stripes around a postcard */
+    .card::before {
+      content: ""; position: absolute; inset: 0; border-radius: 14px; padding: 7px; pointer-events: none;
+      background: repeating-linear-gradient(135deg, var(--red) 0 14px, transparent 14px 22px, var(--blue) 22px 36px, transparent 36px 44px);
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor; mask-composite: exclude;
+    }
+    .icon { width: 72px; height: 72px; border-radius: 16px; display: block; margin: 0 auto; }
+    h1 { font-size: 26px; line-height: 1.2; margin: 16px 0 8px; }
+    p { margin: 0; color: var(--soft); }
+    .code {
+      margin: 22px auto 6px; padding: 12px 18px; border: 2px dashed var(--soft); border-radius: 12px;
+      font: 800 32px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 7px;
+      display: inline-block; user-select: all; cursor: pointer; color: var(--ink);
+    }
+    .hint { font-size: 13px; }
+    .buttons { display: grid; gap: 12px; margin-top: 24px; }
+    .btn {
+      display: block; padding: 15px 18px; border-radius: 16px; font-weight: 700; text-decoration: none;
+      background: var(--red); color: #fff; font-size: 17px; box-shadow: 0 4px 0 #b52f1c;
+    }
+    .btn.alt { background: var(--desk); color: var(--ink); box-shadow: 0 4px 0 var(--line); }
+    .steps { margin-top: 24px; text-align: left; font-size: 15px; color: var(--soft); }
+    .steps strong { color: var(--ink); }
+    .steps ol { margin: 6px 0 0; padding-left: 22px; }
+    footer { margin-top: 18px; font-size: 13px; color: var(--soft); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <img class="icon" src="/letterchess/icon.png" alt="Letter Chess app icon" width="72" height="72">
+      <h1>A game of chess by letter</h1>
+      <p id="lead">A friend invites you to a slow game. Each move travels as a letter, with a note alongside, and arrives with the next morning or evening post where you live.</p>
+
+      <div id="code-box" hidden>
+        <div class="code" id="code" title="Tap to copy"></div>
+        <p class="hint" id="copy-hint">Your invitation code · tap to copy</p>
+      </div>
+
+      <div class="buttons">
+        <a class="btn" id="open" href="#" hidden>Open in Letter Chess</a>
+        <a class="btn alt" id="get" href="#" hidden>Get Letter Chess</a>
+        <p class="hint" id="soon" hidden>Letter Chess is for iPhone and is coming to the App Store soon.</p>
+      </div>
+
+      <div class="steps">
+        <strong>Already have Letter Chess?</strong>
+        <ol>
+          <li>Open Letter Chess.</li>
+          <li>Under <strong>Got an invitation code?</strong>, enter the code above.</li>
+        </ol>
+      </div>
+    </div>
+    <footer>Letter Chess · <a href="/" style="color:inherit">stipe.xyz</a></footer>
+  </main>
+
+  <script>
+    (function () {
+      // Fill in once the app is on the App Store, e.g. 'https://apps.apple.com/app/id1234567890'.
+      var STORE = '';
+      var code = (new URLSearchParams(location.search).get('c') || '').trim().toUpperCase();
+      var valid = /^[A-Z0-9]{6}$/.test(code);
+
+      if (valid) {
+        document.getElementById('code').textContent = code;
+        document.getElementById('code-box').hidden = false;
+        document.getElementById('code').addEventListener('click', function () {
+          if (!navigator.clipboard) return;
+          navigator.clipboard.writeText(code).then(function () {
+            document.getElementById('copy-hint').textContent = 'Copied!';
+          });
+        });
+        // A universal link opens the app straight away when it's installed; this button is for
+        // when the page opened in the browser anyway.
+        var open = document.getElementById('open');
+        open.href = 'letterchess://invite/' + code;
+        open.hidden = false;
+      } else {
+        document.getElementById('lead').textContent =
+          'This invitation link is incomplete. Ask your friend for their 6-character invitation code.';
+      }
+      if (STORE) {
+        var get = document.getElementById('get');
+        get.href = STORE;
+        get.hidden = false;
+      } else {
+        document.getElementById('soon').hidden = false;
+      }
+    })();
+  </script>
+</body>
+</html>
