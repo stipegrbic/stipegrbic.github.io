@@ -1,0 +1,169 @@
+---
+layout: null
+permalink: /letterchess/
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Letter Chess: chess by letter, at the pace of real post</title>
+  <meta name="description" content="Play slow chess with friends by letter. Each move travels in an envelope from your town to theirs, with a note alongside it.">
+  <meta property="og:title" content="Letter Chess">
+  <meta property="og:description" content="Chess by letter, at the pace of real post. Each move travels in an envelope from your town to your friend's.">
+  <meta property="og:image" content="https://stipe.xyz/letterchess/screen-envelope.jpg">
+  <meta property="og:url" content="https://stipe.xyz/letterchess/">
+  <meta name="apple-itunes-app" content="app-id=6847055055">
+  <link rel="icon" href="/letterchess/icon.png">
+  <style>
+    :root {
+      --desk: #ffe8a3; --card: #fffaf0; --ink: #1d2340; --soft: #4f5b88;
+      --red: #e8432c; --blue: #2a5bd7; --line: #ead9a8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --desk: #16203d; --card: #1f2a4d; --ink: #f2f3f8; --soft: #b4bddf; --line: #2c3a66; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--desk); color: var(--ink);
+      font: 18px/1.55 ui-rounded, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    a { color: var(--blue); }
+    @media (prefers-color-scheme: dark) { a { color: #8fb0ff; } }
+    .wrap { max-width: 1040px; margin: 0 auto; padding-left: 20px; padding-right: 20px; }
+
+    header { padding: 56px 0 24px; text-align: center; }
+    .icon { width: 96px; height: 96px; }
+    h1 { font-size: clamp(38px, 7vw, 58px); line-height: 1.1; margin: 18px 0 10px; letter-spacing: -0.5px; }
+    .lead { font-size: clamp(19px, 2.6vw, 23px); color: var(--soft); max-width: 640px; margin: 0 auto 28px; }
+    .buttons { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; align-items: center; }
+    .button {
+      display: inline-block; padding: 14px 26px; border-radius: 14px; font-weight: 800; text-decoration: none;
+      background: var(--red); color: #fff; box-shadow: 0 4px 0 #b8301e;
+    }
+    .button:hover { background: #d63a24; }
+    .soon { color: var(--soft); font-weight: 700; font-size: 16px; }
+
+    .screens { display: flex; gap: 22px; padding-top: 36px; padding-bottom: 12px; overflow-x: auto; }
+    .screens figure:first-child { margin-left: auto; }
+    .screens figure:last-child { margin-right: auto; }
+    .screens figure { margin: 0; flex: 0 0 auto; width: min(300px, 78vw); text-align: center; }
+    .screens img {
+      width: 100%; height: auto; display: block; border-radius: 30px; border: 6px solid var(--card);
+      box-shadow: 0 8px 0 var(--line);
+    }
+    .screens figcaption { margin-top: 14px; font-weight: 700; color: var(--soft); font-size: 16px; }
+
+    section { padding-top: 64px; }
+    h2 { font-size: clamp(28px, 4vw, 36px); margin: 0 0 20px; text-align: center; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 18px; }
+    .card {
+      position: relative; background: var(--card); border-radius: 14px; padding: 26px 24px 22px;
+      box-shadow: 0 6px 0 var(--line);
+    }
+    .grid.two { grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); }
+    .card h3 { margin: 0 0 6px; font-size: 21px; }
+    .card p { margin: 0; color: var(--soft); }
+    .step { display: inline-block; width: 34px; height: 34px; line-height: 34px; text-align: center; border-radius: 50%;
+      background: var(--blue); color: #fff; font-weight: 800; margin-bottom: 12px; }
+
+    .postcard { max-width: 640px; margin: 0 auto; text-align: center; padding: 34px 28px 30px; }
+    /* The airmail stripes around a postcard, as on the invitation page */
+    .postcard::before {
+      content: ""; position: absolute; inset: 0; border-radius: 14px; padding: 7px; pointer-events: none;
+      background: repeating-linear-gradient(135deg, var(--red) 0 14px, transparent 14px 22px, var(--blue) 22px 36px, transparent 36px 44px);
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor; mask-composite: exclude;
+    }
+    .postcard p { color: var(--ink); font-size: 19px; margin: 0 0 18px; }
+
+    footer { padding-top: 48px; padding-bottom: 40px; text-align: center; color: var(--soft); font-size: 15px; }
+    footer a { margin: 0 8px; }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <img class="icon" src="/letterchess/icon.png" alt="The Letter Chess icon: a postage stamp with a knight and a postmark">
+    <h1>Letter Chess</h1>
+    <p class="lead">Chess by letter, at the pace of real post. Each move travels in an envelope from your town to your friend's, with a note alongside it.</p>
+    <div class="buttons">
+      <a class="button" href="https://apps.apple.com/app/id6847055055">Get it on the App Store</a>
+      <span class="soon">Android: coming soon</span>
+    </div>
+  </header>
+
+  <div class="screens wrap" aria-label="Screens from the app">
+    <figure>
+      <img src="/letterchess/screen-envelope.jpg" width="640" height="1391" alt="An airmail envelope from Ana in Toronto, addressed to Marko in Zagreb, with a stamp and a postmark">
+      <figcaption>A letter arrives</figcaption>
+    </figure>
+    <figure>
+      <img src="/letterchess/screen-letter.jpg" width="640" height="1391" alt="A handwritten letter from Ana with her move, bishop to e6">
+      <figcaption>Read the move and the note</figcaption>
+    </figure>
+    <figure>
+      <img src="/letterchess/screen-game.jpg" width="640" height="1391" alt="The chessboard after Ana's move, with her letter folded below it">
+      <figcaption>Think it over, then write back</figcaption>
+    </figure>
+  </div>
+
+  <section class="wrap">
+    <h2>How the post works</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="step">1</span>
+        <h3>Write your move</h3>
+        <p>Make your move on the board, write a few lines to your friend, choose a stamp and seal the envelope.</p>
+      </div>
+      <div class="card">
+        <span class="step">2</span>
+        <h3>The letter travels</h3>
+        <p>The farther apart you live, the longer it's on the way: about eight hours in the same town, two days or more across an ocean.</p>
+      </div>
+      <div class="card">
+        <span class="step">3</span>
+        <h3>The postman comes</h3>
+        <p>Letters arrive with the morning or afternoon post where your friend lives, so nobody is woken by a move.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>Made for slow games with friends</h2>
+    <div class="grid two">
+      <div class="card">
+        <h3>Several games at once</h3>
+        <p>Keep a game going with each friend. Your mailbox shows whose letter is waiting and whose is on the way.</p>
+      </div>
+      <div class="card">
+        <h3>Your own stamp</h3>
+        <p>Pick from a dozen stamps, or turn a photo of yours into a printed stamp of your own.</p>
+      </div>
+      <div class="card">
+        <h3>Keepsakes</h3>
+        <p>Finished games are kept with every letter in them. Replay one move by move, save it as a picture, or ask for a rematch.</p>
+      </div>
+      <div class="card">
+        <h3>No ads, no tracking</h3>
+        <p>Letter Chess is made by one person. Priority stamps, for a letter that can't wait, are the only thing for sale.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="card postcard">
+      <p>No clock and no hurry. Read the letter, think about the move over a coffee, and write back when you're ready.</p>
+      <div class="buttons">
+        <a class="button" href="https://apps.apple.com/app/id6847055055">Get Letter Chess</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="wrap">
+    <a href="/thoughts/2026-12-14-letterchess-support">Help</a>
+    <a href="/thoughts/2026-12-14-letterchess-privacy-policy">Privacy</a>
+    <a href="mailto:stipegrbic@hotmail.com">Contact</a>
+    <p>Letter Chess by <a href="/">Stipe Grbić</a></p>
+  </footer>
+</body>
+</html>
