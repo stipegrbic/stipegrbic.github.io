@@ -11,5 +11,17 @@
         "93:8B:9F:B7:C9:E7:F9:7A:1C:20:55:B5:4B:EE:B4:03:C2:6C:E5:7C:45:AB:D1:D5:D5:FF:47:60:90:C8:82:F1"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "xyz.stipe.letterchess",
+      "sha256_cert_fingerprints": [
+        "1B:FA:5E:13:AA:32:A3:E5:AB:BE:15:82:04:88:6F:46:C5:B5:D8:A2:D5:9D:35:55:DB:D7:33:90:29:62:2B:FE"
+      ]
+    }
   }
 ]
