@@ -5,9 +5,9 @@ layout: app-page
 ---
 **Privacy Policy — Letter Chess**
 
-Last updated: 14.12.2026.
+Last updated: 15.12.2026.
 
-Letter Chess is slow chess by letter between friends. Each move travels as a letter, with a note alongside, and arrives with the postman where your friend lives. This policy says plainly what the app keeps, where, and who can see it.
+Letter Chess is slow chess by letter between friends, on iPhone and Android. Each move travels as a letter, with a note alongside, and arrives with the postman where your friend lives. This policy says plainly what the app keeps, where, and who can see it.
 
 THE SHORT VERSION
 
@@ -29,7 +29,7 @@ WHAT IS STORED, AND WHY
 
 WHERE IT IS KEPT
 
-Everything is stored with Google Firebase (Cloud Firestore, Cloud Storage and Cloud Functions) in the European Union (Belgium, europe-west1). Notifications go through Firebase Cloud Messaging and Apple Push Notifications.
+Everything is stored with Google Firebase (Cloud Firestore, Cloud Storage and Cloud Functions) in the European Union (Belgium, europe-west1). Notifications go through Firebase Cloud Messaging, and on iPhone also Apple Push Notifications.
 
 WHO CAN SEE WHAT
 
