@@ -20,7 +20,8 @@
       "namespace": "android_app",
       "package_name": "xyz.stipe.letterchess",
       "sha256_cert_fingerprints": [
-        "1B:FA:5E:13:AA:32:A3:E5:AB:BE:15:82:04:88:6F:46:C5:B5:D8:A2:D5:9D:35:55:DB:D7:33:90:29:62:2B:FE"
+        "1B:FA:5E:13:AA:32:A3:E5:AB:BE:15:82:04:88:6F:46:C5:B5:D8:A2:D5:9D:35:55:DB:D7:33:90:29:62:2B:FE",
+        "6E:B3:AA:1F:91:56:A1:9F:94:65:88:C5:D7:ED:70:CC:4F:88:44:DA:B1:20:28:77:FE:25:6B:0B:00:BC:57:68"
       ]
     }
   }
