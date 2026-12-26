@@ -14,10 +14,12 @@ content:
         type: date
       - name: categories
         label: Categories
-        type: collection
+        type: string
+        list: true
       - name: tags
         label: Tags
-        type: collection
+        type: string
+        list: true
       - name: body
         label: Body
         type: rich-text
@@ -43,7 +45,7 @@ content:
         type: string
       - name: date
         label: Date
-        type: date 
+        type: date
       - name: layout
         label: Layout
         type: string
