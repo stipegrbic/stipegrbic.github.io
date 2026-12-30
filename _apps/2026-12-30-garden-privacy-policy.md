@@ -12,6 +12,7 @@ My Plant Corner · last updated 2026/12/30
 
 - There is no account, no advertising, and no tracking across other apps or websites. We never sell data.
 - Your garden is saved on your phone. A copy leaves it only if you invite friends.
+- The game counts which of its parts people use only if you say yes to that.
 - A photo leaves your phone only if you say yes to having it painted. We don’t keep it. The company behind the AI deletes it after 30 days, with the few exceptions described below.
 
 ## Who we are
@@ -20,7 +21,24 @@ My Plant Corner is made by Stipe Grbić, who is responsible for your data. Write
 
 ## What stays on your phone
 
-Your gardens, your settings and your reminders are kept on your phone only. The game uses your phone’s time zone to choose plants that are common where you live, and that doesn’t leave the phone either. If you back up your phone, the backup may include the game. Deleting the app deletes what it has saved on the phone.
+Your gardens, your settings and your reminders are kept on your phone only. The game uses your phone’s time zone to choose plants that are common where you live. That happens on the phone, too. If you back up your phone, the backup may include the game. Deleting the app deletes what it has saved on the phone.
+
+## When you let us count along
+
+We would like to know what people enjoy in the game and where they get stuck. The game asks you once whether it may count along. Until you say yes, nothing is counted and nothing is sent. If you say no, everything in the game works just the same. You can change your answer at any time in the menu, under “Count along”.
+
+If you say yes, the app uses Google Analytics for Firebase, a service from Google. It receives:
+
+- which parts of the game you use, from a short fixed list, such as “watered a plant” or “opened the shop”,
+- when you open the game, for how long, and when the app or your phone’s system has been updated,
+- if you buy a painting, which one, its price and the currency,
+- the model of your phone, its system and language, and the version of the app,
+- roughly where you are, such as the country and the city. Google works this out from your internet (IP) address and then discards the address,
+- a random number for this copy of the app, so that we can see how many people come back.
+
+It never receives your photos, names, messages or codes. We have switched off everything in this service that is meant for advertising, including the advertising identifier of your phone.
+
+If you change your mind, the counting stops at once and the app throws the random number away. Google deletes the single records after 2 months. The totals, such as “half of all players opened the shop”, stay.
 
 ## When you have a photo painted
 
@@ -70,14 +88,15 @@ Apple shows us figures such as the number of downloads, purchases and refunds, w
 
 ## Who else receives data
 
-Only the companies named here, and only for the purposes described: Google (server and database), Anthropic (painting) and Apple (counting free paintings, and payments). They have to protect your data at least as well as this policy promises. Our server and database are in Belgium. Google and Anthropic may also process data in the United States and other countries. Their data processing terms include the safeguards that European law requires for this.
+Only the companies named here, and only for the purposes described: Google (server, database and, if you let us count along, statistics), Anthropic (painting) and Apple (counting free paintings, and payments). They have to protect your data at least as well as this policy promises. Our server and database are in Belgium. Google and Anthropic may also process data in the United States and other countries. Their data processing terms include the safeguards that European law requires for this.
 
 ## Why we may use your data
 
-European law asks for a reason for each use. For painting a photo it is your consent. For visits and purchases it is that you asked for this service. For counting paintings and for technical records it is our legitimate interest in keeping the service affordable and safe.
+European law asks for a reason for each use. For painting a photo and for counting along it is your consent. For visits and purchases it is that you asked for this service. For counting paintings and for technical records it is our legitimate interest in keeping the service affordable and safe.
 
 ## Your choices and rights
 
+- You can switch off “Count along” in the menu at any time.
 - You can change your mind about photos at any time by not sending any more. We can’t call back one that has already been sent, because neither we nor Anthropic can tell that it is yours. It is deleted as described above.
 - You can end visits at any time with “Stop the visits”.
 - You can ask us what we have stored about you, and have it corrected, deleted or handed over, or object to its use. As there are no accounts, we need your invitation code to find your garden.
