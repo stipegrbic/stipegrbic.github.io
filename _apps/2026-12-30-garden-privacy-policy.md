@@ -40,7 +40,13 @@ They go to our server, which runs at Google. The server passes the photo, the pi
 
 Please choose a photo without people, documents or anything else you want to keep private.
 
-**Counting free paintings.** To show how many you have left, the app sends its random numbers, the token from Apple and your painter code to our server when you choose a place, even before you pick a photo. Apple keeps two yes-or-no marks per iPhone for us that say how many free paintings it has had. They stay when you delete the app. We don’t learn which iPhone it is. Our server also keeps the random numbers, with how often the painter has worked on each painting, for up to 400 days.
+**Counting free paintings.** To show how many you have left, the app sends its random numbers, the token from Apple and your painter code to our server when you choose a place, even before you pick a photo. Apple keeps two yes-or-no marks per iPhone for us that say how many free paintings it has had. They stay when you delete the app. We don’t learn which iPhone it is. Our server also keeps the random numbers, with how often the painter has worked on each painting, for up to 400 days. A painting you have paid for but not received yet stays there until you have it.
+
+## When you buy a painting
+
+You pay Apple. We never learn your name, your Apple Account or your payment details. Apple gives the app a signed receipt, which says what was bought, when, for how much and in which country, and has identification numbers from Apple. The app keeps it on your phone and sends it to our server together with the numbers above, so that you get what you have paid for.
+
+Our server doesn’t keep the receipt. It keeps only the number of the purchase, how many paintings were in it and how many you have used. That isn’t deleted automatically, because your paintings never expire.
 
 ## When you invite friends
 
@@ -60,15 +66,15 @@ When the app contacts our server, or somebody opens an invitation link, Google r
 
 ## What Apple tells us
 
-Apple shows us figures such as the number of downloads. If you have allowed your iPhone to share analytics with app developers, they also include how often the app is opened and whether it crashes. You can change that in your iPhone’s settings, under Privacy & Security. If you test the app through TestFlight, Apple also shows us how often you open it, its crashes, the feedback you send, and your name and email address if you were invited by email.
+Apple shows us figures such as the number of downloads, purchases and refunds, without names. If you have allowed your iPhone to share analytics with app developers, they also include how often the app is opened and whether it crashes. You can change that in your iPhone’s settings, under Privacy & Security. If you test the app through TestFlight, Apple also shows us how often you open it, its crashes, the feedback you send, and your name and email address if you were invited by email.
 
 ## Who else receives data
 
-Only the companies named here, and only for the purposes described: Google (server and database), Anthropic (painting) and Apple (counting free paintings). They have to protect your data at least as well as this policy promises. Our server and database are in Belgium. Google and Anthropic may also process data in the United States and other countries. Their data processing terms include the safeguards that European law requires for this.
+Only the companies named here, and only for the purposes described: Google (server and database), Anthropic (painting) and Apple (counting free paintings, and payments). They have to protect your data at least as well as this policy promises. Our server and database are in Belgium. Google and Anthropic may also process data in the United States and other countries. Their data processing terms include the safeguards that European law requires for this.
 
 ## Why we may use your data
 
-European law asks for a reason for each use. For painting a photo it is your consent. For visits it is that you asked for this service. For counting paintings and for technical records it is our legitimate interest in keeping the service affordable and safe.
+European law asks for a reason for each use. For painting a photo it is your consent. For visits and purchases it is that you asked for this service. For counting paintings and for technical records it is our legitimate interest in keeping the service affordable and safe.
 
 ## Your choices and rights
 
