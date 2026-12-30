@@ -3,7 +3,6 @@ title: garden-privacy-policy
 date: 2026-12-30
 layout: app-page
 ---
-```markdown
 # Privacy Policy
 
 My Plant Corner · last updated 2026/12/30
@@ -109,5 +108,3 @@ The game is not aimed at children. If you are under 16, please ask a parent befo
 ## Changes
 
 If the game starts to use data in a new way, we will change this page and its date first. If the change needs your consent, the game will ask you.
-
-```
