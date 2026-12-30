@@ -88,6 +88,20 @@ Everybody who has your code can see the name and the garden, so give it only to 
 
 If you give a present, your friend sees the name you typed. The server also keeps a scrambled form of your app’s random number with your friend’s presents, for up to 90 days, so that everybody can give one present a day.
 
+## When you report or block
+
+You can report a painting, a friend’s garden or a present to us. Nothing is sent until you tap “Send the report”. Our server then stores your reason, what you type about it, and
+
+- for a painting, the description from which the game draws it, but never your photo,
+- for a garden, a copy of it and its name,
+- for a present, the name of the giver.
+
+We use this only to look at the report and to decide whether we have to close a garden or improve the painter. We don’t write down who has reported it, and we delete it after 90 days. So that nobody sends too many reports, the server remembers a scrambled form of your app’s random number for 3 days. If we close a garden, we delete its code and its copy, and the server remembers for a year, under a scrambled number, that it is closed.
+
+If you block somebody, the server keeps a scrambled number for this person with your garden until you unblock them or stop the visits. To keep blocked people out, the app sends its random number when you visit a garden. We don’t store it then.
+
+Our reason for all this is our legitimate interest in keeping the visits safe and friendly.
+
 ## Technical records
 
 When the app contacts our server, or somebody opens an invitation link, Google records the internet (IP) address, the time and the kind of device. We need this to keep the service running and to stop misuse. The records of our server are deleted after 30 days. Google keeps those of invitation links for a few months.
