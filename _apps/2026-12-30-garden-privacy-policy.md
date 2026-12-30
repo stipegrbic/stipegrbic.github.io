@@ -6,7 +6,7 @@ layout: app-page
 ```markdown
 # Privacy Policy
 
-My Plant Corner · last updated [DATE]
+My Plant Corner · last updated 2026/12/30
 
 ## In short
 
@@ -16,7 +16,7 @@ My Plant Corner · last updated [DATE]
 
 ## Who we are
 
-My Plant Corner is made by [NAME], [POSTAL ADDRESS], who is responsible for your data. Write to [CONTACT EMAIL] with any question or request.
+My Plant Corner is made by Stipe Grbić, who is responsible for your data. Write to stipegrbic@hotmail.com with any question or request.
 
 ## What stays on your phone
 
