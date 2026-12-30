@@ -12,6 +12,7 @@ My Plant Corner · last updated 2026/12/30
 - There is no account, no advertising, and no tracking across other apps or websites. We never sell data.
 - Your garden is saved on your phone. A copy leaves it only if you invite friends.
 - The game counts which of its parts people use only if you say yes to that.
+- The game asks for your rough location only if you switch on the weather from your home. We don’t store it on our server.
 - A photo leaves your phone only if you say yes to having it painted. We don’t keep it. The company behind the AI deletes it after 30 days, with the few exceptions described below.
 
 ## Who we are
@@ -20,7 +21,17 @@ My Plant Corner is made by Stipe Grbić, who is responsible for your data. Write
 
 ## What stays on your phone
 
-Your gardens, your settings and your reminders are kept on your phone only. The game uses your phone’s time zone to choose plants that are common where you live. That happens on the phone, too. If you back up your phone, the backup may include the game. Deleting the app deletes what it has saved on the phone.
+Your gardens, your settings and your reminders are kept on your phone only. The game uses your phone’s time zone to choose the plants and the weather that are common where you live. That happens on the phone, too. If you back up your phone, the backup may include the game. Deleting the app deletes what it has saved on the phone.
+
+## When you want the weather from your home
+
+Normally the weather in your garden is what is usual for the season in your part of the world. In the menu you can switch on “Weather from your home”. Only then does your phone ask whether the game may see your location. An approximate location is enough.
+
+The game asks for it once. It rounds it to about 10 kilometres and keeps it on your phone. While you play, it sends the rounded location and your time zone to our server at Google, at most about once an hour. The server passes both on to Apple Weather, a service from Apple, which answers with the weather. It doesn’t tell Apple who is asking.
+
+Our server keeps the rounded location and the weather for it in its working memory for a short time, usually about an hour, so that it doesn’t have to ask Apple again. Nothing links them to you, and they are never written down. Apple says that it uses the location only to give the weather.
+
+When you switch it off, the game deletes the location and the weather from your phone. You can also take the permission back in the settings of your phone.
 
 ## When you let us count along
 
@@ -48,16 +59,16 @@ If you say yes, these things are sent:
 - the part of the photo you chose, without hidden details such as where it was taken,
 - pictures of the painting so far, so it can be compared with the photo,
 - what you type if you ask for a change,
-- random numbers the app has made up for itself and for this painting, a one-time token from Apple, and a painter code if you have entered one.
+- random numbers the app has made up for itself and for this painting, and a one-time token from Apple.
 
-They go to our server, which runs at Google. The server passes the photo, the pictures and your words on to Anthropic, whose AI, Claude, describes your place. It doesn’t pass on the numbers, the token or the code.
+They go to our server, which runs at Google. The server passes the photo, the pictures and your words on to Anthropic, whose AI, Claude, describes your place. It doesn’t pass on the numbers or the token.
 
 - **We** don’t store the photo, the pictures or your words.
 - **Anthropic** deletes them after 30 days. It may keep them longer if the law requires it, or for up to two years if its safety systems flag them as a breach of its rules. Its staff can’t read them by default. A small group of reviewers may do so in special cases, such as when something has been flagged. Under its terms for companies like us, Anthropic may not use them to train its AI.
 
 Please choose a photo without people, documents or anything else you want to keep private.
 
-**Counting free paintings.** To show how many you have left, the app sends its random numbers, the token from Apple and your painter code to our server when you choose a place, even before you pick a photo. Apple keeps two yes-or-no marks per iPhone for us that say how many free paintings it has had. They stay when you delete the app. We don’t learn which iPhone it is. Our server also keeps the random numbers, with how often the painter has worked on each painting, for up to 400 days. A painting you have paid for but not received yet stays there until you have it.
+**Counting free paintings.** To show how many you have left, the app sends its random numbers and the token from Apple to our server when you choose a place, even before you pick a photo. Apple keeps two yes-or-no marks per iPhone for us that say how many free paintings it has had. They stay when you delete the app. We don’t learn which iPhone it is. Our server also keeps the random numbers, with how often the painter has worked on each painting, for up to 400 days. A painting you have paid for but not received yet stays there until you have it.
 
 ## When you buy a painting
 
@@ -87,15 +98,15 @@ Apple shows us figures such as the number of downloads, purchases and refunds, w
 
 ## Who else receives data
 
-Only the companies named here, and only for the purposes described: Google (server, database and, if you let us count along, statistics), Anthropic (painting) and Apple (counting free paintings, and payments). They have to protect your data at least as well as this policy promises. Our server and database are in Belgium. Google and Anthropic may also process data in the United States and other countries. Their data processing terms include the safeguards that European law requires for this.
+Only the companies named here, and only for the purposes described: Google (server, database and, if you let us count along, statistics), Anthropic (painting) and Apple (counting free paintings, payments and, if you switch it on, the weather). They have to protect your data at least as well as this policy promises. Our server and database are in Belgium. Google and Anthropic may also process data in the United States and other countries. Their data processing terms include the safeguards that European law requires for this.
 
 ## Why we may use your data
 
-European law asks for a reason for each use. For painting a photo and for counting along it is your consent. For visits and purchases it is that you asked for this service. For counting paintings and for technical records it is our legitimate interest in keeping the service affordable and safe.
+European law asks for a reason for each use. For painting a photo, for counting along and for the weather from your home it is your consent. For visits and purchases it is that you asked for this service. For counting paintings and for technical records it is our legitimate interest in keeping the service affordable and safe.
 
 ## Your choices and rights
 
-- You can switch off “Count along” in the menu at any time.
+- You can switch off “Count along” and “Weather from your home” in the menu at any time.
 - You can change your mind about photos at any time by not sending any more. We can’t call back one that has already been sent, because neither we nor Anthropic can tell that it is yours. It is deleted as described above.
 - You can end visits at any time with “Stop the visits”.
 - You can ask us what we have stored about you, and have it corrected, deleted or handed over, or object to its use. As there are no accounts, we need your invitation code to find your garden.
