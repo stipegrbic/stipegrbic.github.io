@@ -5,7 +5,7 @@ layout: app-page
 ---
 # Privacy Policy
 
-My Plant Corner · last updated 2026/12/30
+My Plant Corner · last updated 2026/12/31
 
 ## In short
 
@@ -61,9 +61,9 @@ If you say yes, these things are sent:
 - what you type if you ask for a change,
 - random numbers the app has made up for itself and for this painting, and a one-time token from Apple.
 
-They go to our server, which runs at Google. The server passes the photo, the pictures and your words on to Anthropic, whose AI, Claude, describes your place. It doesn’t pass on the numbers or the token.
+They go to our server, which runs at Google. The server first checks your words against a list of words that don’t belong in the game. Then it passes the photo, the pictures and your words on to Anthropic. Anthropic’s AI, Claude, checks that nothing in them breaks our rules, such as something sexual, hateful or violent or a photo of a person, and then describes your place. At the end, it checks the finished painting. Our server doesn’t pass on the numbers or the token.
 
-- **We** don’t store the photo, the pictures or your words.
+- **We** don’t store the photo, the pictures or your words. If something is refused, our server notes only the kind of reason, and in the entry for the painting how often that has happened.
 - **Anthropic** deletes them after 30 days. It may keep them longer if the law requires it, or for up to two years if its safety systems flag them as a breach of its rules. Its staff can’t read them by default. A small group of reviewers may do so in special cases, such as when something has been flagged. Under its terms for companies like us, Anthropic may not use them to train its AI.
 
 Please choose a photo without people, documents or anything else you want to keep private.
@@ -78,7 +78,7 @@ Our server doesn’t keep the receipt. It keeps only the number of the purchase,
 
 ## When you invite friends
 
-If you create an invitation, our server at Google stores:
+If you create an invitation, our server at Google checks your name against a list of words that don’t belong in the game, and stores:
 
 - the name you type, which can be a nickname,
 - a copy of the garden you share, with its plants and things. If you had the place painted from a photo, the copy includes that painting of your home, but never the photo,
@@ -86,7 +86,7 @@ If you create an invitation, our server at Google stores:
 
 Everybody who has your code can see the name and the garden, so give it only to people you trust. “Stop the visits” in the game deletes the code, the copy and the waiting presents at once. If your app hasn’t renewed the copy for 90 days, nobody can open it any more, and it is then deleted automatically.
 
-If you give a present, your friend sees the name you typed. The server also keeps a scrambled form of your app’s random number with your friend’s presents, for up to 90 days, so that everybody can give one present a day.
+If you give a present, your friend sees the name you typed. It is checked in the same way. The server also keeps a scrambled form of your app’s random number with your friend’s presents, for up to 90 days, so that everybody can give one present a day.
 
 ## When you report or block
 
