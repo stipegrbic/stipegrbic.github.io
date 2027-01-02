@@ -8,13 +8,42 @@ permalink: /letterchess/
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Letter Chess: chess by letter, at the pace of real post</title>
-  <meta name="description" content="Play slow chess with friends by letter. Each move travels in an envelope from your town to theirs, with a note alongside it.">
+  <meta name="description" content="Play slow chess with friends by letter, on iPhone and Android. Each move travels in an envelope from your town to theirs, with a note alongside it.">
+  <link rel="canonical" href="https://stipe.xyz/letterchess/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffe8a3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16203d" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Letter Chess">
   <meta property="og:title" content="Letter Chess">
   <meta property="og:description" content="Chess by letter, at the pace of real post. Each move travels in an envelope from your town to your friend's.">
-  <meta property="og:image" content="https://stipe.xyz/letterchess/screen-envelope.jpg">
+  <meta property="og:image" content="https://stipe.xyz/letterchess/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Letter Chess: an airmail envelope from Ana in Toronto, addressed to Marko in Zagreb">
   <meta property="og:url" content="https://stipe.xyz/letterchess/">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="apple-itunes-app" content="app-id=6847055055">
-  <link rel="icon" href="/letterchess/icon.png">
+  <link rel="icon" type="image/png" href="/letterchess/icon.png">
+  <link rel="apple-touch-icon" href="/letterchess/apple-touch-icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Letter Chess",
+    "description": "Slow chess by letter with friends. One move per letter, carried by the postman.",
+    "url": "https://stipe.xyz/letterchess/",
+    "image": "https://stipe.xyz/letterchess/icon.png",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "iOS, Android",
+    "installUrl": [
+      "https://apps.apple.com/app/id6847055055",
+      "https://play.google.com/store/apps/details?id=xyz.stipe.letterchess"
+    ],
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "author": { "@type": "Person", "name": "Stipe Grbić", "url": "https://stipe.xyz/" }
+  }
+  </script>
   <style>
     :root {
       --desk: #ffe8a3; --card: #fffaf0; --ink: #1d2340; --soft: #4f5b88;
@@ -33,16 +62,18 @@ permalink: /letterchess/
     .wrap { max-width: 1040px; margin: 0 auto; padding-left: 20px; padding-right: 20px; }
 
     header { padding: 56px 0 24px; text-align: center; }
-    .icon { width: 96px; height: 96px; }
+    .icon { width: 96px; height: 96px; border-radius: 22px; }
     h1 { font-size: clamp(38px, 7vw, 58px); line-height: 1.1; margin: 18px 0 10px; letter-spacing: -0.5px; }
     .lead { font-size: clamp(19px, 2.6vw, 23px); color: var(--soft); max-width: 640px; margin: 0 auto 28px; }
     .buttons { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; align-items: center; }
     .button {
-      display: inline-block; padding: 14px 26px; border-radius: 14px; font-weight: 800; text-decoration: none;
+      display: inline-block; min-width: min(276px, 100%); padding: 14px 20px; text-align: center; border-radius: 14px; font-size: 19px; font-weight: 800; text-decoration: none;
       background: var(--red); color: #fff; box-shadow: 0 4px 0 #b8301e;
     }
     .button:hover { background: #d63a24; }
-    .soon { color: var(--soft); font-weight: 700; font-size: 16px; }
+    a:focus-visible, .screens:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; border-radius: 14px; }
+    @media (prefers-color-scheme: dark) { a:focus-visible, .screens:focus-visible { outline-color: #8fb0ff; } }
+    .platforms { color: var(--soft); font-weight: 700; font-size: 16px; margin: 18px 0 0; }
 
     .screens { display: flex; gap: 22px; padding-top: 36px; padding-bottom: 12px; overflow-x: auto; }
     .screens figure:first-child { margin-left: auto; }
@@ -88,11 +119,13 @@ permalink: /letterchess/
     <p class="lead">Chess by letter, at the pace of real post. Each move travels in an envelope from your town to your friend's, with a note alongside it.</p>
     <div class="buttons">
       <a class="button" href="https://apps.apple.com/app/id6847055055">Get it on the App Store</a>
-      <span class="soon">Android: coming soon</span>
+      <a class="button" href="https://play.google.com/store/apps/details?id=xyz.stipe.letterchess">Get it on Google Play</a>
     </div>
+    <p class="platforms">For iPhone and Android</p>
   </header>
 
-  <div class="screens wrap" aria-label="Screens from the app">
+  <main>
+  <div class="screens wrap" role="region" aria-label="Screens from the app" tabindex="0">
     <figure>
       <img src="/letterchess/screen-envelope.jpg" width="640" height="1391" alt="An airmail envelope from Ana in Toronto, addressed to Marko in Zagreb, with a stamp and a postmark">
       <figcaption>A letter arrives</figcaption>
@@ -154,10 +187,12 @@ permalink: /letterchess/
     <div class="card postcard">
       <p>No clock and no hurry. Read the letter, think about the move over a coffee, and write back when you're ready.</p>
       <div class="buttons">
-        <a class="button" href="https://apps.apple.com/app/id6847055055">Get Letter Chess</a>
+        <a class="button" href="https://apps.apple.com/app/id6847055055">Get it on the App Store</a>
+        <a class="button" href="https://play.google.com/store/apps/details?id=xyz.stipe.letterchess">Get it on Google Play</a>
       </div>
     </div>
   </section>
+  </main>
 
   <footer class="wrap">
     <a href="/thoughts/2026-12-14-letterchess-support">Help</a>

@@ -23,6 +23,7 @@ sitemap: false
       :root { --desk: #16203d; --card: #1f2a4d; --ink: #f2f3f8; --soft: #a9b3d6; --line: #2c3a66; }
     }
     * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
     body {
       margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
       padding: 24px 16px; background: var(--desk); color: var(--ink);
@@ -75,8 +76,9 @@ sitemap: false
 
       <div class="buttons">
         <a class="btn" id="open" href="#" hidden>Open in Letter Chess</a>
-        <a class="btn alt" id="get" href="#" hidden>Get Letter Chess</a>
-        <p class="hint" id="soon" hidden>Letter Chess is coming to the App Store and Google Play soon.</p>
+        <a class="btn alt" id="get" href="#" hidden>Get it on the App Store</a>
+        <a class="btn alt" href="https://play.google.com/store/apps/details?id=xyz.stipe.letterchess">Get it on Google Play</a>
+        <p class="hint" id="soon" hidden>Letter Chess is coming to the App Store soon.</p>
       </div>
 
       <div class="steps">
@@ -92,7 +94,7 @@ sitemap: false
 
   <script>
     (function () {
-      // Fill in once the app is on the App Store, e.g. 'https://apps.apple.com/app/id1234567890'.
+      // Fill in once the app is on the App Store: 'https://apps.apple.com/app/id6847055055'.
       var STORE = '';
       var code = (new URLSearchParams(location.search).get('c') || '').trim().toUpperCase();
       var valid = /^[A-Z0-9]{6}$/.test(code);
